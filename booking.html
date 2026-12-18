@@ -1,0 +1,44 @@
+<section id="book">
+  <h1 id="book-title">Prenota un tavolo</h1>
+  <form>
+    <label>Data<input type="date" name="date" required /></label
+    ><label
+      >Persone<input type="number" min="1" name="count" value="2" required
+    /></label>
+    <label>Orario<select name="time" required></select></label
+    ><label
+      >Nome<input
+        name="guest"
+        autocomplete="given-name"
+        required
+        pattern=".*\S.*"
+        maxlength="60"
+    /></label>
+    <label class="wide"
+      >Note facoltative<textarea
+        name="notes"
+        rows="2"
+        maxlength="350"
+        placeholder="Esigenze particolari o ricorrenza"
+      ></textarea>
+    </label>
+    <p class="wide note">
+      Controlla il riepilogo, poi invia la richiesta dalla tua app di posta. Il
+      tavolo è riservato solo dopo la conferma del ristorante.
+    </p>
+    <button class="wide cta">
+      Rivedi richiesta <svg><use href="#arrow" /></svg>
+    </button>
+  </form>
+  <div id="summary" hidden>
+    <p></p>
+    <button id="edit">Modifica dati</button
+    ><a class="cta"
+      >Apri la posta <svg><use href="#arrow" /></svg
+    ></a>
+    <p class="note">
+      Invia l’email a ristorantesaporedimare01@gmail.com e attendi conferma.
+    </p>
+  </div>
+  <a class="call" href="tel:+393274661036">Oppure chiama il 327 466 1036</a>
+</section>

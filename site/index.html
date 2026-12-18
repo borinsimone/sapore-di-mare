@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#100e0c" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Ristorante e pizzeria a Rivarolo Canavese — Sapore di Mare</title>
+    <link
+      rel="preload"
+      href="display.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>.logo img { filter: url(#logo-white); }</style>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="index">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <filter id="logo-white" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="
+            0 0 0 0 1
+            0 0 0 0 1
+            0 0 0 0 1
+            -0.36 -1.2 -0.12 1.53 0" />
+        </filter>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M2 12h19m-8-8 8 8-8 8" />
+        </symbol>
+        <symbol id="x" viewBox="0 0 24 24">
+          <path d="M4 4l16 16M20 4 4 20" />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="wrap top">
+        <a class="logo" aria-current="page" href="index.html" aria-label="Sapore di Mare, home"
+          ><img src="aragosta.webp" alt="" /><img
+            src="marchio.webp"
+            alt="Sapore di Mare · Ristorante Pizzeria"
+        /></a>
+        <nav>
+          <a href="cucina.html">Cucina</a><a href="menu.html">Menù</a
+          ><a href="ristorante.html">Il ristorante</a
+          ><a href="eventi.html">Eventi</a><a href="contatti.html">Contatti</a>
+        </nav>
+        <a class="tel" href="tel:+393274661036">327 466 1036</a>
+        <button
+          id="burger"
+          aria-label="Apri navigazione"
+          data-open="navigation"
+        >
+          <svg viewBox="0 0 32 22"><path d="M1 6h30M1 16h30" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="inizio"><section class="hero">
+  <picture
+    ><source media="(max-width:700px)" srcset="fuoco.webp" />
+    <img
+      src="forno.webp"
+      fetchpriority="high"
+      alt="Pizza in cottura nel forno a legna"
+  /></picture>
+  <div class="wrap intro">
+    <h1>Stasera<br />si esce.</h1>
+    <a class="cta" href="prenota.html">
+      Prenota un tavolo <svg><use href="#arrow" /></svg>
+    </a>
+  </div>
+</section>
+<div class="location">
+  <div class="wrap line">
+    <span
+      ><svg><use href="#pin" /></svg>Rivarolo Canavese
+      <span class="address"> · Corso Re Arduino, 2</span></span
+    ><a href="contatti.html">Dove siamo</a>
+  </div>
+</div>
+<section class="wrap kitchen" id="cucina">
+  <div class="line">
+    <h2>Dalla cucina</h2>
+    <a class="link" href="menu.html">
+      Menù <svg><use href="#arrow" /></svg>
+    </a>
+  </div>
+  <div class="food">
+    <a href="menu.html">
+      <img src="mare.webp" alt="Pasta con cozze e gamberi" /><span
+        >Di mare <svg><use href="#arrow" /></svg
+      ></span>
+    </a>
+    <a href="terra.html">
+      <img src="terra.webp" alt="Carne alla griglia" /><span
+        >Di terra <svg><use href="#arrow" /></svg
+      ></span>
+    </a>
+    <a href="pizze.html">
+      <img src="pizza.webp" alt="Pizza appena sfornata" /><span
+        >Pizze <svg><use href="#arrow" /></svg
+      ></span>
+    </a>
+  </div>
+</section>
+<section class="venue" id="ristorante">
+  <div class="wrap story">
+    <div>
+      <h2>Da noi,<br /><em>a Rivarolo.</em></h2>
+      <p>
+        Ci trovi in Corso Re Arduino, al numero 2. In sala, accanto al bancone,
+        c’è il forno a legna.
+      </p>
+      <p>
+        Se siete in tanti, ordinate qualcosa da dividere. Un piatto di ostriche,
+        due pizze al centro e poi ognuno sceglie il suo secondo.
+      </p>
+      <a class="link visit" href="ristorante.html"
+        >Scopri il locale <svg><use href="#arrow" /></svg
+      ></a>
+      <div class="line pager">
+        <button class="prev" aria-label="Foto precedente">
+          <svg><use href="#arrow" /></svg></button
+        ><span id="caption" aria-live="polite"></span
+        ><button class="next" aria-label="Foto successiva">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </div>
+    </div>
+    <figure>
+      <img
+        id="photo"
+        src="sala.webp"
+        alt="Sala di Sapore di Mare"
+        loading="lazy"
+      />
+    </figure>
+  </div>
+</section>
+<section class="events" id="eventi">
+  <img src="eventi.webp" alt="Brindisi a tavola" loading="lazy" />
+  <div class="wrap">
+    <h2>Una tavolata<br /><em>per voi.</em></h2>
+    <p>
+      Compleanni, cerimonie e cene aziendali. Raccontaci cosa festeggi e in
+      quanti sarete, così possiamo proporti un menù per l’occasione.
+    </p>
+    <a class="cta" href="eventi.html">
+      Scopri gli eventi <svg><use href="#arrow" /></svg>
+    </a>
+  </div>
+</section>
+</main>
+    <footer id="contatti">
+      <div class="wrap">
+        <div class="line">
+          <h2>Ci vediamo<br /><em>a tavola.</em></h2>
+          <a class="cta" href="prenota.html">
+            Prenota un tavolo <svg><use href="#arrow" /></svg>
+          </a>
+        </div>
+        <div class="contacts">
+          <div>
+            <h3>Dove siamo</h3>
+            Corso Re Arduino, 2<br />10086 Rivarolo Canavese (TO)<br /><a
+              class="link"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Sapore+di+Mare+Corso+Re+Arduino+2+Rivarolo+Canavese"
+              target="_blank"
+              rel="noopener"
+              >Indicazioni <svg><use href="#arrow" /></svg
+            ></a>
+          </div>
+          <div>
+            <h3>Contatti</h3>
+            <a href="tel:+393274661036">327 466 1036</a><br /><a
+              href="mailto:ristorantesaporedimare01@gmail.com"
+              >ristorantesaporedimare01@gmail.com</a
+            >
+          </div>
+          <div>
+            <h3>Seguici</h3>
+            <a href="https://www.instagram.com/saporedimarerivarolo/"
+              >Instagram</a
+            ><br /><a
+              href="https://www.facebook.com/p/Sapore-di-Mare-100093258801481/"
+              >Facebook</a
+            >
+          </div>
+        </div>
+        <div class="line fine">
+          <span>Sapore di Mare · P. IVA 12898640011</span
+          ><a href="#inizio"
+            >Torna su <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="navigation" aria-label="Navigazione">
+      <div class="top">
+        <a class="logo" aria-current="page" href="index.html" aria-label="Sapore di Mare, home">
+          <img src="aragosta.webp" alt=""><img src="marchio.webp" alt="Sapore di Mare">
+        </a>
+        <button class="close" aria-label="Chiudi" autofocus>
+          <svg><use href="#x" /></svg>
+        </button>
+      </div>
+            <a href="cucina.html">Cucina</a><a href="menu.html">Menù</a
+      ><a href="ristorante.html">Il ristorante</a
+      ><a href="eventi.html">Eventi</a><a href="contatti.html">Contatti</a
+      ><a class="cta" href="prenota.html">
+        Prenota un tavolo <svg><use href="#arrow" /></svg>
+      </a>
+    </dialog>
+  </body>
+</html>

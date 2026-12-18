@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#100e0c" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Il tuo evento — Sapore di Mare</title>
+    <link
+      rel="preload"
+      href="display.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>.logo img { filter: url(#logo-white); }</style>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="richiesta-evento">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <filter id="logo-white" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="
+            0 0 0 0 1
+            0 0 0 0 1
+            0 0 0 0 1
+            -0.36 -1.2 -0.12 1.53 0" />
+        </filter>
+        <symbol id="arrow" viewBox="0 0 24 24">
+          <path d="M2 12h19m-8-8 8 8-8 8" />
+        </symbol>
+        <symbol id="x" viewBox="0 0 24 24">
+          <path d="M4 4l16 16M20 4 4 20" />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <div class="wrap top">
+        <a class="logo" href="index.html" aria-label="Sapore di Mare, home"
+          ><img src="aragosta.webp" alt="" /><img
+            src="marchio.webp"
+            alt="Sapore di Mare · Ristorante Pizzeria"
+        /></a>
+        <nav>
+          <a href="cucina.html">Cucina</a><a href="menu.html">Menù</a
+          ><a href="ristorante.html">Il ristorante</a
+          ><a href="eventi.html">Eventi</a><a href="contatti.html">Contatti</a>
+        </nav>
+        <a class="tel" href="tel:+393274661036">327 466 1036</a>
+        <button
+          id="burger"
+          aria-label="Apri navigazione"
+          data-open="navigation"
+        >
+          <svg viewBox="0 0 32 22"><path d="M1 6h30M1 16h30" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="inizio"><div class="wrap booking"><img src="eventi.webp" alt="Brindisi"><section id="book">
+  <h1 id="book-title">Il tuo evento</h1>
+  <form>
+    <label>Data<input type="date" name="date" required /></label
+    ><label
+      >Persone<input type="number" min="1" name="count" value="2" required
+    /></label>
+    <label>Orario<select name="time" required></select></label
+    ><label
+      >Nome<input
+        name="guest"
+        autocomplete="given-name"
+        required
+        pattern=".*\S.*"
+        maxlength="60"
+    /></label>
+    <label class="wide"
+      >Note facoltative<textarea
+        name="notes"
+        rows="2"
+        maxlength="350"
+        placeholder="Occasione, preferenze per il menù e altre esigenze"
+      ></textarea>
+    </label>
+    <p class="wide note">
+      Controlla il riepilogo, poi invia la richiesta dalla tua app di posta. Il
+      tavolo è riservato solo dopo la conferma del ristorante.
+    </p>
+    <button class="wide cta">
+      Rivedi richiesta <svg><use href="#arrow" /></svg>
+    </button>
+  </form>
+  <div id="summary" hidden>
+    <p></p>
+    <button id="edit">Modifica dati</button
+    ><a class="cta"
+      >Apri la posta <svg><use href="#arrow" /></svg
+    ></a>
+    <p class="note">
+      Invia l’email a ristorantesaporedimare01@gmail.com e attendi conferma.
+    </p>
+  </div>
+  <a class="call" href="tel:+393274661036">Oppure chiama il 327 466 1036</a>
+</section>
+</div></main>
+    <footer class="compact"><div class="wrap"><div class="line fine">
+          <span>Sapore di Mare · P. IVA 12898640011</span
+          ><a href="#inizio"
+            >Torna su <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="navigation" aria-label="Navigazione">
+      <div class="top">
+        <a class="logo" href="index.html" aria-label="Sapore di Mare, home">
+          <img src="aragosta.webp" alt=""><img src="marchio.webp" alt="Sapore di Mare">
+        </a>
+        <button class="close" aria-label="Chiudi" autofocus>
+          <svg><use href="#x" /></svg>
+        </button>
+      </div>
+            <a href="cucina.html">Cucina</a><a href="menu.html">Menù</a
+      ><a href="ristorante.html">Il ristorante</a
+      ><a href="eventi.html">Eventi</a><a href="contatti.html">Contatti</a
+      ><a class="cta" href="prenota.html">
+        Prenota un tavolo <svg><use href="#arrow" /></svg>
+      </a>
+    </dialog>
+  </body>
+</html>
